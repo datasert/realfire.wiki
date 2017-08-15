@@ -16,6 +16,11 @@ Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 64bit. If you ha
 $ java -d64 -version
 This Java instance does not support a 64-bit JVM. Please install the desired version.
 ```
+If you do have 32 bit JDK, install 64 version of Java as follows.
+
+Mac: Best way to install java in Mac is via [Brew](https://brew.sh/). Check this [help](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac) for instructions.
+
+Windows: You will have to download from [Oracle Site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Make sure you select **Windows x64**. Check out this [help](https://blog.nem.io/how-to-install-java-8-64-bit-on-windows/) for instructions.
 
 Download
 --
