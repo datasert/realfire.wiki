@@ -10,7 +10,7 @@ java version "1.8.0_121"
 Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 ```
-Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 3264bit. If you have 32 bit JDK, it will give following message.
+Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 64bit. If you have 32 bit JDK, it will give following message.
 
 ```
 $ java -d64 -version
