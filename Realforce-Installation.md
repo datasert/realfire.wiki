@@ -1,4 +1,4 @@
-System Setup
+Check System
 --
 Realforce is a desktop application built on top of Java 8 and industry standard Eclipse RCP Platform. It is supported on Mac, Windows and Linux platforms.
 
@@ -25,7 +25,7 @@ Windows [realforce-2.0.16-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.
 
 Mac [realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-mac.x86_64.tar.gz)
 
-Installation
+Install
 --
 Realforce is a portal application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders.
 
@@ -35,7 +35,7 @@ Windows: `C:\Users\{username}\Tools\Realforce`
 
 Mac/Linux: `~/Applications`
 
-Usage
+Launch
 --
 Launch the executable as outlined below to start the app.
 
@@ -49,7 +49,9 @@ Mac
 First time: Right click on Realforce.app from extracted folder and select Open.
 Subsequently: Double click on Realforce.app from extracted folder.
 ```
-
+Update
+--
+Realforce has update check built in. It usually check for newer versions automatically and prompt you to install latest version. If you would like to check manually, navigate to menu `Help -> Realforce -> Check for Updates` and it should inform on latest version availability.
 
 
  
