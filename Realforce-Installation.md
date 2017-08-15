@@ -1,0 +1,38 @@
+System Setup
+--
+Realforce is a desktop application built on top of Java 8 and industry standard Eclipse RCP Platform. It is supported on Mac, Windows and Linux platforms.
+
+The only system requirement is that Java 8 64 bit JDK is installed in your system. Note that 32bit JDK will not work. You can check if your system has 64 bit jvm using following command.
+
+```
+$ java -d64 -version
+java version "1.8.0_121"
+Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
+```
+Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 32 bit. If you have 32 bit JDK, it will give following message.
+
+```
+$ java -d64 -version
+This Java instance does not support a 64-bit JVM. Please install the desired version.
+```
+
+Download
+--
+Latest version of Realforce can be downloaded from following links. Mac and Linux versions are packaged as `.tar.gz` and windows version is packaged as `.zip`. Full download size is around `110MB`.
+
+[Windows realforce-2.0.16-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-windows.x86_64.zip)
+
+[Mac realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-mac.x86_64.tar.gz)
+
+Installation
+--
+Realforce is a portal application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders.
+
+Just extract the downloaded package into a folder where you want to keep the executables. However, here are some suggestions.
+
+Windows: `C:\Users\{username}\Tools\Realforce`
+Mac/Linux: `~/Applications`
+
+
+ 
