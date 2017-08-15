@@ -21,9 +21,9 @@ Download
 --
 Latest version of Realforce can be downloaded from following links. Mac and Linux versions are packaged as `.tar.gz` and windows version is packaged as `.zip`. Full download size is around `110MB`.
 
-[Windows realforce-2.0.16-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-windows.x86_64.zip)
+Windows [realforce-2.0.16-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-windows.x86_64.zip)
 
-[Mac realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-mac.x86_64.tar.gz)
+Mac [realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.16/realforce-2.0.16-mac.x86_64.tar.gz)
 
 Installation
 --
@@ -32,7 +32,24 @@ Realforce is a portal application, which doesn't install files into sensitive pl
 Just extract the downloaded package into a folder where you want to keep the executables. However, here are some suggestions.
 
 Windows: `C:\Users\{username}\Tools\Realforce`
+
 Mac/Linux: `~/Applications`
+
+Usage
+--
+Launch the executable as outlined below to start the app.
+
+Windows
+```
+Run realforce.exe from extracted folder
+```
+
+Mac
+```
+First time: Right click on Realforce.app from extracted folder and select Open.
+Subsequently: Double click on Realforce.app from extracted folder.
+```
+
 
 
  
