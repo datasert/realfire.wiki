@@ -27,7 +27,7 @@ Mac [realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/r
 
 Install
 --
-Realforce is a portal application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders.
+Realforce is a "Portable" application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders.
 
 Just extract the downloaded package into a folder where you want to keep the executables. However, here are some suggestions.
 
