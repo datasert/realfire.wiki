@@ -1,4 +1,4 @@
-Check System
+System Requirements
 --
 Realforce is a desktop application built on top of Java 8 and industry standard Eclipse RCP Platform. It is supported on Mac, Windows and Linux platforms.
 
