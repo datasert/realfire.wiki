@@ -27,7 +27,7 @@ Mac [realforce-2.0.16-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/r
 
 Install
 --
-Realforce is a "Portable" application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders.
+Realforce is a "Portable" application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders. It will run from the folder that you have extracted to.
 
 Just extract the downloaded package into a folder where you want to keep the executables. However, here are some suggestions.
 
@@ -49,6 +49,10 @@ Mac
 First time: Right click on Realforce.app from extracted folder and select Open.
 Subsequently: Double click on Realforce.app from extracted folder.
 ```
+Workspace
+--
+Realforce creates a workspace folder to store all configuration, data, cache etc., This folder is created at `~/.datasertrealforce` in all platforms.
+
 Update
 --
 Realforce has update check built in. It usually check for newer versions automatically and prompt you to install latest version. If you would like to check manually, navigate to menu `Help -> Realforce -> Check for Updates` and it should inform on latest version availability.
