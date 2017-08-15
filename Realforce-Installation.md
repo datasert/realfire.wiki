@@ -2,7 +2,7 @@ System Setup
 --
 Realforce is a desktop application built on top of Java 8 and industry standard Eclipse RCP Platform. It is supported on Mac, Windows and Linux platforms.
 
-The only system requirement is that Java 8 64 bit JDK is installed in your system. Note that 32bit JDK will not work. You can check if your system has 64 bit jvm using following command.
+The only system requirement is that Java 8 64 bit JDK is installed in your system. Note that 32bit JDK will not work. You can check if your system has 64 bit Java using following command.
 
 ```
 $ java -d64 -version
@@ -10,7 +10,7 @@ java version "1.8.0_121"
 Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 ```
-Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 32 bit. If you have 32 bit JDK, it will give following message.
+Notice the *Java HotSpot(TM) 64-Bit* part, which confirms it is 3264bit. If you have 32 bit JDK, it will give following message.
 
 ```
 $ java -d64 -version
