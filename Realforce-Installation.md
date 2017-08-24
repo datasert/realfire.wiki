@@ -18,9 +18,9 @@ This Java instance does not support a 64-bit JVM. Please install the desired ver
 ```
 If you do have 32 bit JDK, install 64 version of Java as follows.
 
-Mac: Best way to install java in Mac is via [Brew](https://brew.sh/). Check this [help](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac) for instructions.
+**Mac**: Best way to install java in Mac is via [Brew](https://brew.sh/). Check out [this help](https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac) for instructions.
 
-Windows: You will have to download from [Oracle Site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Make sure you select **Windows x64**. Check out this [help](https://blog.nem.io/how-to-install-java-8-64-bit-on-windows/) for instructions.
+**Windows**: You will have to download from [Oracle Site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Make sure you select **Windows x64**. Check out [this help](https://blog.nem.io/how-to-install-java-8-64-bit-on-windows/) for instructions.
 
 Download
 --
@@ -30,13 +30,16 @@ Windows [realforce-2.0.18-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.
 
 Mac [realforce-2.0.18-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.18/realforce-2.0.18-mac.x86_64.tar.gz)
 
+Linux
+(due to build issue, Linux downloads are not available yet)!
+
 Install
 --
-Realforce is a "Portable" application, which doesn't install files into sensitive places like `Program Files` or `/Applications` folders. It will run from the folder that you have extracted to.
+Realforce is a "Portable" application, which doesn't install files into protected places like `Program Files` or `/Applications` folders. It will run from the folder that you have extracted to.
 
 Just extract the downloaded package into a folder where you want to keep the executables. However, here are some suggestions.
 
-Windows: `C:\Users\{username}\Tools\Realforce`
+Windows: `C:\Users\{username}\Applications`
 
 Mac/Linux: `~/Applications`
 
@@ -56,11 +59,17 @@ Subsequently: Double click on Realforce.app from extracted folder.
 ```
 Workspace
 --
-Realforce creates a workspace folder to store all configuration, data, cache etc., This folder is created at `~/.datasertrealforce` in all platforms.
+Realforce creates a workspace folder to store all configuration, data, cache etc., This folder is created at `~/.realforce` in all platforms.
 
 Update
 --
 Realforce has update check built in. It usually check for newer versions automatically and prompt you to install latest version. If you would like to check manually, navigate to menu `Help -> Realforce -> Check for Updates` and it should inform on latest version availability.
 
+Having trouble?
+--
+If you have any kind of issues (either System Setup, Product Installation or Product Usage), feel free to get in touch with us at <support@datasert.com> or by creating issue at <https://github.com/datasert/datasert-realforce/issues/new>.
 
+Have Feature Request?
+--
+Do you have some feature in mind that would be helpful for others? Let us know, and we promise we will do our best to have it implemented. Create an issue with feature request at <https://github.com/datasert/datasert-realforce/issues/new>.
  
