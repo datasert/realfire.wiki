@@ -26,9 +26,9 @@ Download
 --
 Latest version of Realforce can be downloaded from following links. Mac and Linux versions are packaged as `.tar.gz` and windows version is packaged as `.zip`. Full download size is around `110MB`.
 
-Windows [realforce-2.0.20-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.20/realforce-2.0.20-windows.x86_64.zip)
+Windows [realforce-2.0.21-windows.x86_64.zip](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.21/realforce-2.0.21-windows.x86_64.zip)
 
-Mac [realforce-2.0.20-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.20/realforce-2.0.20-mac.x86_64.tar.gz)
+Mac [realforce-2.0.21-mac.x86_64.tar.gz](https://d22f903b4ze18b.cloudfront.net/realforce/releases/2.0.21/realforce-2.0.21-mac.x86_64.tar.gz)
 
 Linux
 (due to build issue, Linux downloads are not available yet)!
