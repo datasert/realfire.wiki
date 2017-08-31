@@ -6,7 +6,7 @@ It unifies all data interactions with Salesforce into a easy to use, performing 
 
 Features
 --
-Check out this [wiki](../Realforce-Features) for more details
+Check out this [wiki](./Realforce-Features) for more details
 
 System Requirements
 --
