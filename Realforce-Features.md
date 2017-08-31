@@ -1,6 +1,6 @@
 Overview
 --
-We are currently working on detailing all features of Realforce at <https://www.datasert.com>. Meanwhile here is list of features that it has. If you a feature in mind that might help others, please create an [issue](https://github.com/datasert/datasert-realforce/issues) and we will be glad to implement it.
+We are currently working on detailing all features of Realforce at <https://www.datasert.com> Meanwhile here is list of features that it has. If you a feature in mind that might help others, please create an [issue](https://github.com/datasert/datasert-realforce/issues) and we will be glad to implement it.
 
 Features
 --
