@@ -1,6 +1,15 @@
-System Requirements
+Overview
 --
 Realforce is a desktop application built on top of Java 8 and industry standard Eclipse RCP Platform. It is supported on Mac, Windows and Linux platforms.
+
+It unifies all data interactions with Salesforce into a easy to use, performing and feature rich solution. It started in 2010 as "Realforce Explorer" and recently rebranded as "Datasert Realforce".
+
+Features
+--
+Check out this [wiki](../Realforce-Features) for more details
+
+System Requirements
+--
 
 The only system requirement is that Java 8 64 bit JDK is installed in your system. Note that 32bit JDK will not work. You can check if your system has 64 bit Java using following command.
 
