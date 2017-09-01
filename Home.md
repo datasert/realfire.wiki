@@ -1,1 +1,8 @@
-Welcome to the datasert-realforce wiki!
+Features
+==
+See [this](./Realforce-Features) wiki
+
+Installation
+==
+See [this](./Realforce-Installation) wiki
+
