@@ -41,6 +41,7 @@ Features
     Open any Salesforce Record by its id
     Export queried details into CSV
     Paginate all executed records
+    Copy one or more Records as Apex Code
 
 ### Apex Editor
     Write and Execute Anonymous Apex
